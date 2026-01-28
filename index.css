@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    background-color: #242020;
+    color: white;
+}
+
+.container {
+    position: relative;
+    height: 100vh;
+}
+.head {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 300px;
+    width: 500px; 
+    border-radius: 20px;
+    background-color: #a72525;
+    background: linear-gradient(90deg, #a72525 0%, #283392 100%);
+}
+.ear1 {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: -2%;
+    height: 130px;
+    width: 170px;
+    border-radius: 10px;
+    background-color: #a82626;
+}
+.ear2 {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 102%;
+    height: 130px;
+    width: 170px;
+    border-radius: 10px;
+    background-color: #283392;
+}
+.head,
+.head .ear1,
+.head .ear2 {
+    box-shadow: 0px 0px 10px 1px rgb(0, 0, 0);
+}
+
+.eye1 {
+    position: absolute;
+    height: 110px;
+    width: 130px;
+    top: 50%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    background-color: black;
+    border-radius: 20px;
+}
+.eye2 {
+    position: absolute;
+    height: 110px;
+    width: 130px;
+    top: 50%;
+    left: 75%;
+    transform: translate(-50%, -50%);
+    background-color: black;
+    border-radius: 20px;
+}
+.eye1, .eye2 {
+    box-shadow: 0px 0px 10px 1px rgb(0, 0, 0);
+}
+
+.nose {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 82%;
+    left: 50%;
+    width: 80px;
+    height: 60px;
+    background-color: black;
+    clip-path: polygon(
+        0% 0%,
+        100% 0%,
+        50% 100%
+    );
+    border-radius: 20px;
+}
